@@ -117,7 +117,7 @@ I apasionuar pas Programimit dhe zgjidhjeve inovative digjitale.
 </table>
 
 <p align="center">
-  <a href="https://rilindkycyku.dev/#projects">
+  <a href="https://www.rilindkycyku.dev/projects">
     <img src="https://img.shields.io/badge/Shiko_Të_Gjitha_Projektet-10B981?style=for-the-badge&logo=react&logoColor=white" alt="View All Projects" />
   </a>
 </p>
