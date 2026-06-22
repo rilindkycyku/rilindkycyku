@@ -107,12 +107,6 @@ I apasionuar pas Programimit dhe zgjidhjeve inovative digjitale.
       <a href="https://github.com/rilindkycyku/MosqueScreenTV"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
       <a href="https://tv.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Live-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live" /></a>
     </td>
-    <td width="50%" valign="top">
-      <h4>🔍 ARBK - Kërko Biznesin</h4>
-      <p>Chrome Extension për automatizimin e kërkimit të bizneseve në sistemin ARBK.</p>
-      <a href="https://github.com/rilindkycyku/ARBKCrawlerChromeExtension"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      <a href="https://chromewebstore.google.com/detail/arbk-k%C3%ABrko-biznesin/ekghbegmgipofaljpolgjfhpiakfpomj/"><img src="https://img.shields.io/badge/Chrome_Store-4285F4?style=flat-square&logo=google-chrome&logoColor=white" alt="Chrome Store" /></a>
-    </td>
   </tr>
 </table>
 
