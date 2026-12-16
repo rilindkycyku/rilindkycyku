@@ -1,6 +1,6 @@
 <h1 align="center" style="border-bottom: none;">
-  <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.herokuapp.com/?lines=Përshëndetje!+👋;Unë+jam+Rilind+Kyçyku;Back+End+Developer;ASP.NET+Core;Database;&center=true&size=30&color=10B981">
+  <a href="https://rilindkycyku.dev">
+    <img src="https://readme-typing-svg.demolab.com/?lines=P%C3%ABrsh%C3%ABndetje!+%F0%9F%91%8B;Un%C3%AB+jam+Rilind+Ky%C3%A7yku;Zhvillues+Full-Stack;ASP.NET+Core+%26+React;Microsoft+SQL+Server&center=true&size=30&color=10B981" alt="Rilind Kyçyku - Zhvillues Full-Stack">
   </a>
 </h1>
 
@@ -14,10 +14,11 @@
 
 I apasionuar pas Programimit dhe zgjidhjeve inovative digjitale.
 
+*   💼 **Puna:** **Junior Software Developer** në **DataProgNet** (nga gushti 2026) - full-stack me ASP.NET MVC, .NET Core, AngularJS dhe DevExpress mbi Microsoft SQL Server.
 *   🎓 **Arsimimi:** Absolvent në **Kolegjin UBT**, dega Shkenca Kompjuterike dhe Inxhinieri.
 *   🏫 **Trajnimet:** Kam përfunduar kurset në **BONEVET** (Python dhe WordPress), ku kam hedhur hapat e parë në ndërtimin e aplikacioneve dhe uebfaqeve.
-*   💼 **Përvoja:** Kam punuar si **Asistent i Mentores** së kursit Python në **BONEVET** për një periudhë 2 mujore, duke ndihmuar në edukimin teknologjik të gjeneratave të reja.
-*   💻 **Sot:** I fokusuar në zhvillimin e sistemeve komplekse me **React, .NET Core** dhe **Flutter**, duke synuar gjithmonë performancë dhe dizajne premium.
+*   🤝 **Përvoja e mëparshme:** Kam punuar si **Asistent Mentor** i kursit Python në **BONEVET** për një periudhë 2 mujore, duke ndihmuar në edukimin teknologjik të gjeneratave të reja.
+*   💻 **Projektet e mia:** Ndërtoj sisteme biznesi si **FinanCare** dhe aplikacione për komunitetin, me **ASP.NET Core, React** dhe **Flutter**.
 
 ---
 
@@ -35,6 +36,8 @@ I apasionuar pas Programimit dhe zgjidhjeve inovative digjitale.
       <img src="https://img.shields.io/badge/PixiJS-E91E63?style=flat-square&logo=pixijs&logoColor=white" />
       <img src="https://img.shields.io/badge/Material_UI-0081CB?style=flat-square&logo=mui&logoColor=white" />
       <img src="https://img.shields.io/badge/Bootstrap-7952B3?style=flat-square&logo=bootstrap&logoColor=white" />
+      <img src="https://img.shields.io/badge/AngularJS-E23237?style=flat-square&logo=angular&logoColor=white" />
+      <img src="https://img.shields.io/badge/DevExpress-FF7200?style=flat-square" />
     </td>
     <td width="50%" valign="top">
       <strong>Backend & Database</strong><br>
@@ -45,12 +48,12 @@ I apasionuar pas Programimit dhe zgjidhjeve inovative digjitale.
       <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" />
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" />
       <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
-      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white" />
+      <img src="https://img.shields.io/badge/C%23-239120?style=flat-square&logo=dotnet&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>Dev Tools & Payments</strong><br>
+      <strong>Mobile, Tools & Payments</strong><br>
       <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" />
       <img src="https://img.shields.io/badge/VSCode-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" />
       <img src="https://img.shields.io/badge/Stripe-008CDD?style=flat-square&logo=stripe&logoColor=white" />
@@ -58,6 +61,9 @@ I apasionuar pas Programimit dhe zgjidhjeve inovative digjitale.
       <img src="https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white" />
       <img src="https://img.shields.io/badge/Figma-black?style=flat-square&logo=figma&logoColor=white" />
       <img src="https://img.shields.io/badge/Android_Studio-3DDC84?style=flat-square&logo=android-studio&logoColor=white" />
+      <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" />
+      <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
     </td>
     <td width="50%" valign="top">
       <strong>Languages</strong><br>
@@ -77,33 +83,41 @@ I apasionuar pas Programimit dhe zgjidhjeve inovative digjitale.
   <tr>
     <td width="50%" valign="top">
       <h4>🏢 FinanCare</h4>
-      <p>Platformë gjithëpërfshirëse për kontabilitet dhe POS. Ndërtuar me <b>ASP.NET Core, React</b> dhe <b>MSSQL</b>.</p>
-      <a href="https://github.com/rilindkycyku/FinanCare"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      <a href="https://financare.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h4>🕌 Xhamia e Dushkajës</h4>
-      <p>Uebfaqe komunitare për xhaminë e fshatit Dushkajë. Projekt me impakt social në komunikimin me xhematin.</p>
-      <a href="https://github.com/rilindkycyku/XhamiaEDushkajes"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
-      <a href="https://www.xhamiaedushkajes.org/"><img src="https://img.shields.io/badge/Live-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live" /></a>
-    </td>
-  </tr>
-  <tr>
-     <td width="50%" valign="top">
-      <h4>🛒 InfinitMarket</h4>
-      <p>Platformë E-commerce e avancuar me integrim të Stripe, sistem 2FA dhe dashboard administrimi.</p>
-      <a href="https://github.com/rilindkycyku/InfinitMarket-Lab2"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      <p>Platformë për shitje (POS), fiskalizim të certifikuar nga ATK dhe kontabilitet, për dyqane dhe restorante. Ndërtuar me <b>ASP.NET Core, React</b> dhe <b>MSSQL</b>. <i>Kodi është privat.</i></p>
+      <a href="https://financare.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Website-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
+      <a href="https://demo.financare.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Live_Demo-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live Demo" /></a>
     </td>
     <td width="50%" valign="top">
       <h4>📱 Kohët e Namazit</h4>
-      <p>Aplikacion hibrid (Android & WearOS). <i>Shënim: Kodi është privat, disponohet vetëm uebfaqja zyrtare.</i></p>
-      <a href="https://kohetenamazit.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Live-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live" /></a>
+      <p>Aplikacion për Android dhe Wear OS me kohët e namazit për Kosovën dhe Shqipërinë. Ndërtuar me <b>Flutter</b> dhe <b>Kotlin</b>. <i>Kodi është privat.</i></p>
+      <a href="https://play.google.com/store/apps/details?id=com.rilindkycyku.kohetenamazitkosove"><img src="https://img.shields.io/badge/Google_Play-414141?style=flat-square&logo=google-play&logoColor=white" alt="Google Play" /></a>
+      <a href="https://kohetenamazit.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Website-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Website" /></a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
+      <h4>🛒 InfinitMarket</h4>
+      <p>Platformë e-commerce e ndërtuar në ekip, me pagesa Stripe, 2FA dhe panel administrimi. Ndërtuar me <b>ASP.NET Core, React, MSSQL</b> dhe <b>MongoDB</b>.</p>
+      <a href="https://github.com/rilindkycyku/InfinitMarket-Lab2"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      <a href="https://infinitmarketlab2.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Live-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live" /></a>
+    </td>
+    <td width="50%" valign="top">
+      <h4>🎓 SMIS</h4>
+      <p>Sistem për menaxhimin e studentëve, projekt ekipi në UBT: regjistrimet, notat dhe pjesëmarrja, me role të ndara. Ndërtuar me <b>ASP.NET Core, React</b> dhe <b>MSSQL</b>.</p>
+      <a href="https://github.com/rilindkycyku/SMIS-W23G37"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      <a href="https://smisubtdemo.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Live-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live" /></a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🕌 Xhamia e Dushkajës</h4>
+      <p>Uebfaqja e xhamisë së Dushkajës në Kaçanik: aktivitetet, kohët e namazit, donacionet dhe kontakti. Ndërtuar me <b>React</b> dhe <b>Tailwind CSS</b>.</p>
+      <a href="https://github.com/rilindkycyku/XhamiaEDushkajes"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
+      <a href="https://www.xhamiaedushkajes.org/"><img src="https://img.shields.io/badge/Live-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live" /></a>
+    </td>
+    <td width="50%" valign="top">
       <h4>📺 MosqueScreenTV</h4>
-      <p>Sistem "Digital Signage" për ekranet e xhamive. Optimizuar për Smart TV me sinkronizim në kohë reale.</p>
+      <p>Ekran informativ për xhami në Smart TV: kohët e namazit, hadithe, ajete dhe njoftime, i konfigurueshëm vetëm me telekomandë. Ndërtuar me <b>React</b>.</p>
       <a href="https://github.com/rilindkycyku/MosqueScreenTV"><img src="https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
       <a href="https://tv.rilindkycyku.dev/"><img src="https://img.shields.io/badge/Live-10B981?style=flat-square&logo=google-chrome&logoColor=white" alt="Live" /></a>
     </td>
@@ -118,10 +132,10 @@ I apasionuar pas Programimit dhe zgjidhjeve inovative digjitale.
 
 ---
 
-### 📉 Aktivitetit në GitHub
+### 📈 Aktiviteti në GitHub
 
 <p align="left">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=rilindkycyku&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=rilindkycyku&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
 <p align="left">
